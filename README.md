@@ -1,51 +1,57 @@
-💎 GlassGallery — A Gallery Beyond the Ordinary
+💎 GlassGallery — Your Media, Beautifully Organized
 
-GlassGallery is a modern image gallery focused on visual simplicity, elegant design, and a clean user experience.
+GlassGallery is a modern multimedia application that brings your photos, videos, music, and files together in one elegant place.
 
-Explore your photos through a refined interface inspired by glass aesthetics. Every detail is designed to make browsing your images feel smooth, natural, and enjoyable.
+Featuring a glass-inspired interface, smooth interactions, and a focus on simplicity, GlassGallery makes managing and enjoying your media a pleasant experience.
 
 ---
 
 ✨ Features
 
-- 🖼️ Browse your image collection
-- 💎 Modern glass-inspired interface
-- 🌫️ Translucent elements and visual effects
-- 🎨 Clean and minimalist design
-- 📱 Mobile-friendly experience
-- ⚡ Smooth and lightweight interactions
+- 🖼️ Gallery — browse and view your photos and images.
+- 🎬 Video Player — enjoy your video collection.
+- 🎵 Music Player — listen to your favorite tracks.
+- 📁 File Manager — browse and organize your files.
+- 💎 Glass UI — translucent elements and modern visual effects.
+- 🎨 Minimalist Design — a clean and comfortable interface.
+- 📱 Mobile Experience — designed with mobile devices in mind.
+
+---
 
 🎯 Our Philosophy
 
-A gallery should be more than a place to store pictures.
+Your files deserve more than a boring interface.
 
-GlassGallery brings together functionality and aesthetics, turning an ordinary photo collection into a beautiful visual experience.
+GlassGallery combines everyday multimedia tools with a modern visual experience, bringing everything together in one place.
 
 ---
 
 🇷🇺 Русская версия
 
-💎 GlassGallery — галерея за пределами обычного
+💎 GlassGallery — твои файлы в красивом оформлении
 
-GlassGallery — современная галерея изображений, в которой сочетаются визуальная простота, элегантный дизайн и удобство использования.
+GlassGallery — современное мультимедийное приложение, объединяющее фотографии, видео, музыку и файлы в одном удобном пространстве.
 
-Просматривайте свои фотографии в изысканном интерфейсе, вдохновлённом стеклянной эстетикой. Каждая деталь создана для плавного, естественного и приятного взаимодействия.
+Стеклянная эстетика, плавные взаимодействия и внимание к деталям превращают повседневную работу с файлами в приятный опыт.
 
 ✨ Возможности
 
-- 🖼️ Просмотр коллекции изображений
-- 💎 Современный интерфейс в стиле Liquid Glass
-- 🌫️ Полупрозрачные элементы и визуальные эффекты
-- 🎨 Чистый и минималистичный дизайн
-- 📱 Удобство на мобильных устройствах
-- ⚡ Плавная работа и лёгкие взаимодействия
-
-🎯 Наша философия
-
-Галерея — это не просто место для хранения фотографий.
-
-GlassGallery объединяет функциональность и эстетику, превращая обычную коллекцию изображений в красивый визуальный опыт.
+- 🖼️ Галерея — просмотр фотографий и изображений.
+- 🎬 Видеоплеер — воспроизведение видеозаписей.
+- 🎵 Музыкальный плеер — прослушивание любимой музыки.
+- 📁 Файловый менеджер — просмотр и организация файлов.
+- 💎 Glass UI — полупрозрачные элементы и современные визуальные эффекты.
+- 🎨 Минималистичный дизайн — чистый и удобный интерфейс.
+- 📱 Мобильный опыт — адаптация для комфортного использования на смартфонах.
 
 ---
 
-GlassGallery — See beyond the image.# GlassGallery
+🎯 Наша философия
+
+Твои файлы заслуживают большего, чем скучный интерфейс.
+
+GlassGallery объединяет повседневные мультимедийные инструменты и современный визуальный стиль, собирая всё необходимое в одном месте.
+
+---
+
+GlassGallery — Everything in one beautiful place.
